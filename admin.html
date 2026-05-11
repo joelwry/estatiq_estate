@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - ESTATIQ</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/utilities.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">ESTATIQ</a>
+            <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="explore.html" class="nav-link">Explore</a></li>
+                <li><a href="smart-home.html" class="nav-link">Smart Home</a></li>
+                <li><a href="community.html" class="nav-link">Community</a></li>
+                <li><a href="ai-assistant.html" class="nav-link">AI Assistant</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-secondary btn-sm" onclick="toggleTheme()" title="Toggle dark mode">
+                    <span id="theme-icon">🌙</span>
+                </button>
+                <button class="btn btn-primary btn-sm">Sign In</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container py-5">
+        <div class="mb-5">
+            <h1 class="mb-2">Admin Dashboard</h1>
+            <p class="text-secondary">Platform administration, user management, analytics, and system monitoring.</p>
+        </div>
+
+        <!-- System Overview -->
+        <div class="grid grid-4 gap-4 mb-5">
+            <div class="card text-center">
+                <div class="admin-metric">12,847</div>
+                <div class="admin-label">Total Users</div>
+                <div class="admin-change positive">+5.2%</div>
+            </div>
+            <div class="card text-center">
+                <div class="admin-metric">3,291</div>
+                <div class="admin-label">Active Properties</div>
+                <div class="admin-change positive">+8.7%</div>
+            </div>
+            <div class="card text-center">
+                <div class="admin-metric">98.5%</div>
+                <div class="admin-label">System Uptime</div>
+                <div class="admin-change neutral">0%</div>
+            </div>
+            <div class="card text-center">
+                <div class="admin-metric">$2.4M</div>
+                <div class="admin-label">Monthly Revenue</div>
+                <div class="admin-change positive">+12.3%</div>
+            </div>
+        </div>
+
+        <div class="grid grid-2 gap-5 mb-5">
+            <!-- User Management -->
+            <div class="card">
+                <h3 class="mb-4">User Management</h3>
+                <div class="admin-tabs">
+                    <button class="tab-btn active" onclick="switchTab('landlords')">Landlords</button>
+                    <button class="tab-btn" onclick="switchTab('tenants')">Tenants</button>
+                    <button class="tab-btn" onclick="switchTab('investors')">Investors</button>
+                </div>
+                <div id="landlords-tab" class="tab-content active">
+                    <div class="user-list">
+                        <div class="user-item">
+                            <div class="user-avatar">SM</div>
+                            <div class="user-info">
+                                <span class="user-name">Sarah Mitchell</span>
+                                <span class="user-role">Premium Landlord</span>
+                            </div>
+                            <div class="user-actions">
+                                <button class="btn btn-sm btn-secondary">Edit</button>
+                                <button class="btn btn-sm btn-danger">Suspend</button>
+                            </div>
+                        </div>
+                        <div class="user-item">
+                            <div class="user-avatar">JR</div>
+                            <div class="user-info">
+                                <span class="user-name">James Rodriguez</span>
+                                <span class="user-role">Basic Landlord</span>
+                            </div>
+                            <div class="user-actions">
+                                <button class="btn btn-sm btn-secondary">Edit</button>
+                                <button class="btn btn-sm btn-danger">Suspend</button>
+                            </div>
+                        </div>
+                        <div class="user-item">
+                            <div class="user-avatar">LC</div>
+                            <div class="user-info">
+                                <span class="user-name">Lisa Chen</span>
+                                <span class="user-role">Enterprise Landlord</span>
+                            </div>
+                            <div class="user-actions">
+                                <button class="btn btn-sm btn-secondary">Edit</button>
+                                <button class="btn btn-sm btn-danger">Suspend</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="tenants-tab" class="tab-content">
+                    <div class="user-list">
+                        <div class="user-item">
+                            <div class="user-avatar">MT</div>
+                            <div class="user-info">
+                                <span class="user-name">Michael Thompson</span>
+                                <span class="user-role">Active Tenant</span>
+                            </div>
+                            <div class="user-actions">
+                                <button class="btn btn-sm btn-secondary">Edit</button>
+                                <button class="btn btn-sm btn-danger">Suspend</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="investors-tab" class="tab-content">
+                    <div class="user-list">
+                        <div class="user-item">
+                            <div class="user-avatar">DW</div>
+                            <div class="user-info">
+                                <span class="user-name">David Wilson</span>
+                                <span class="user-role">Active Investor</span>
+                            </div>
+                            <div class="user-actions">
+                                <button class="btn btn-sm btn-secondary">Edit</button>
+                                <button class="btn btn-sm btn-danger">Suspend</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- System Health -->
+            <div class="card">
+                <h3 class="mb-4">System Health</h3>
+                <div class="health-metrics">
+                    <div class="health-item">
+                        <span class="health-label">API Response Time</span>
+                        <span class="health-value good">245ms</span>
+                    </div>
+                    <div class="health-item">
+                        <span class="health-label">Database Performance</span>
+                        <span class="health-value good">98.5%</span>
+                    </div>
+                    <div class="health-item">
+                        <span class="health-label">Error Rate</span>
+                        <span class="health-value good">0.02%</span>
+                    </div>
+                    <div class="health-item">
+                        <span class="health-label">Memory Usage</span>
+                        <span class="health-value warning">78%</span>
+                    </div>
+                    <div class="health-item">
+                        <span class="health-label">CPU Usage</span>
+                        <span class="health-value good">45%</span>
+                    </div>
+                    <div class="health-item">
+                        <span class="health-label">Storage Used</span>
+                        <span class="health-value good">62%</span>
+                    </div>
+                </div>
+                <button class="btn btn-primary w-100 mt-4">View Detailed Logs</button>
+            </div>
+        </div>
+
+        <div class="grid grid-3 gap-4 mb-5">
+            <!-- Recent Activity -->
+            <div class="card">
+                <h3 class="mb-4">Recent Activity</h3>
+                <div class="activity-feed">
+                    <div class="activity-item">
+                        <div class="activity-icon">👤</div>
+                        <div class="activity-content">
+                            <p>New user registration: Emma Davis</p>
+                            <span class="activity-time">2 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">🏠</div>
+                        <div class="activity-content">
+                            <p>Property listed: Downtown Condo #1205</p>
+                            <span class="activity-time">15 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">💳</div>
+                        <div class="activity-content">
+                            <p>Payment processed: $2,850 rent</p>
+                            <span class="activity-time">1 hour ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">🔧</div>
+                        <div class="activity-content">
+                            <p>Maintenance request submitted</p>
+                            <span class="activity-time">2 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">📊</div>
+                        <div class="activity-content">
+                            <p>Monthly analytics report generated</p>
+                            <span class="activity-time">3 hours ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Moderation -->
+            <div class="card">
+                <h3 class="mb-4">Content Moderation</h3>
+                <div class="moderation-queue">
+                    <div class="moderation-item">
+                        <h4 class="moderation-title">Property Listing Review</h4>
+                        <p class="moderation-description">New listing requires verification</p>
+                        <div class="moderation-actions">
+                            <button class="btn btn-sm btn-success">Approve</button>
+                            <button class="btn btn-sm btn-danger">Reject</button>
+                        </div>
+                    </div>
+                    <div class="moderation-item">
+                        <h4 class="moderation-title">User Review Flagged</h4>
+                        <p class="moderation-description">Inappropriate content detected</p>
+                        <div class="moderation-actions">
+                            <button class="btn btn-sm btn-warning">Review</button>
+                            <button class="btn btn-sm btn-danger">Remove</button>
+                        </div>
+                    </div>
+                    <div class="moderation-item">
+                        <h4 class="moderation-title">Community Post</h4>
+                        <p class="moderation-description">Spam content detected</p>
+                        <div class="moderation-actions">
+                            <button class="btn btn-sm btn-warning">Review</button>
+                            <button class="btn btn-sm btn-danger">Remove</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Financial Overview -->
+            <div class="card">
+                <h3 class="mb-4">Financial Overview</h3>
+                <div class="financial-metrics">
+                    <div class="financial-item">
+                        <span class="financial-label">Monthly Recurring Revenue</span>
+                        <span class="financial-value">$185,000</span>
+                    </div>
+                    <div class="financial-item">
+                        <span class="financial-label">Transaction Fees</span>
+                        <span class="financial-value">$45,000</span>
+                    </div>
+                    <div class="financial-item">
+                        <span class="financial-label">Premium Subscriptions</span>
+                        <span class="financial-value">$98,000</span>
+                    </div>
+                    <div class="financial-item">
+                        <span class="financial-label">One-time Services</span>
+                        <span class="financial-value">$72,000</span>
+                    </div>
+                </div>
+                <div class="financial-chart">
+                    <div class="revenue-breakdown">
+                        <div class="revenue-segment premium" style="width: 40%;">Premium</div>
+                        <div class="revenue-segment transactions" style="width: 18%;">Transactions</div>
+                        <div class="revenue-segment services" style="width: 29%;">Services</div>
+                        <div class="revenue-segment other" style="width: 13%;">Other</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- System Settings -->
+        <div class="card">
+            <h3 class="mb-4">System Settings</h3>
+            <div class="grid grid-4 gap-4">
+                <div class="setting-group">
+                    <h4 class="setting-title">Security</h4>
+                    <div class="setting-item">
+                        <label class="setting-label">Two-Factor Authentication</label>
+                        <input type="checkbox" checked class="setting-toggle">
+                    </div>
+                    <div class="setting-item">
+                        <label class="setting-label">IP Whitelisting</label>
+                        <input type="checkbox" class="setting-toggle">
+                    </div>
+                    <div class="setting-item">
+                        <label class="setting-label">Session Timeout (minutes)</label>
+                        <input type="number" value="30" class="setting-input">
+                    </div>
+                </div>
+                <div class="setting-group">
+                    <h4 class="setting-title">Features</h4>
+                    <div class="setting-item">
+                        <label class="setting-label">AI Assistant</label>
+                        <input type="checkbox" checked class="setting-toggle">
+                    </div>
+                    <div class="setting-item">
+                        <label class="setting-label">Smart Home Integration</label>
+                        <input type="checkbox" checked class="setting-toggle">
+                    </div>
+                    <div class="setting-item">
+                        <label class="setting-label">Community Forums</label>
+                        <input type="checkbox" checked class="setting-toggle">
+                    </div>
+                </div>
+                <div class="setting-group">
+                    <h4 class="setting-title">Notifications</h4>
+                    <div class="setting-item">
+                        <label class="setting-label">Email Alerts</label>
+                        <input type="checkbox" checked class="setting-toggle">
+                    </div>
+                    <div class="setting-item">
+                        <label class="setting-label">SMS Notifications</label>
+                        <input type="checkbox" class="setting-toggle">
+                    </div>
+                    <div class="setting-item">
+                        <label class="setting-label">Push Notifications</label>
+                        <input type="checkbox" checked class="setting-toggle">
+                    </div>
+                </div>
+                <div class="setting-group">
+                    <h4 class="setting-title">Maintenance</h4>
+                    <div class="setting-item">
+                        <label class="setting-label">Scheduled Maintenance</label>
+                        <input type="checkbox" class="setting-toggle">
+                    </div>
+                    <div class="setting-item">
+                        <label class="setting-label">Auto Backups</label>
+                        <input type="checkbox" checked class="setting-toggle">
+                    </div>
+                    <button class="btn btn-primary w-100 mt-3">Save Settings</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-secondary mt-5">
+        <div class="container py-5">
+            <div class="grid grid-4 gap-4 mb-5">
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">About ESTATIQ</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">About Us</a></li>
+                        <li><a href="#" class="footer-link">Careers</a></li>
+                        <li><a href="#" class="footer-link">Blog</a></li>
+                        <li><a href="#" class="footer-link">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Help Center</a></li>
+                        <li><a href="#" class="footer-link">Contact Us</a></li>
+                        <li><a href="#" class="footer-link">FAQ</a></li>
+                        <li><a href="#" class="footer-link">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link">Terms of Service</a></li>
+                        <li><a href="#" class="footer-link">Cookie Policy</a></li>
+                        <li><a href="#" class="footer-link">Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Twitter">
+                            <span>𝕏</span>
+                        </a>
+                        <a href="#" class="social-link" title="LinkedIn">
+                            <span>in</span>
+                        </a>
+                        <a href="#" class="social-link" title="Facebook">
+                            <span>f</span>
+                        </a>
+                        <a href="#" class="social-link" title="Instagram">
+                            <span>📷</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-divider mb-4"></div>
+            <div class="footer-bottom text-center">
+                <p class="text-secondary text-sm mb-2">© 2024 ESTATIQ Real Estate Intelligence Platform. All rights reserved.</p>
+                <p class="text-tertiary text-sm">Transforming real estate with AI, smart homes, and community insights.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js" type="module"></script>
+</body>
+</html>

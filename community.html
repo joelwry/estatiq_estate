@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community - ESTATIQ</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/utilities.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">ESTATIQ</a>
+            <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="explore.html" class="nav-link">Explore</a></li>
+                <li><a href="smart-home.html" class="nav-link">Smart Home</a></li>
+                <li><a href="community.html" class="nav-link active">Community</a></li>
+                <li><a href="ai-assistant.html" class="nav-link">AI Assistant</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-secondary btn-sm" onclick="toggleTheme()" title="Toggle dark mode">
+                    <span id="theme-icon">🌙</span>
+                </button>
+                <button class="btn btn-primary btn-sm">Sign In</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container py-5">
+        <div class="mb-5">
+            <h1 class="mb-2">ESTATIQ Community</h1>
+            <p class="text-secondary">Connect with fellow property owners, investors, and real estate enthusiasts. Share insights, get advice, and build lasting relationships.</p>
+        </div>
+
+        <div class="grid grid-3 gap-4 mb-5">
+            <!-- Community Stats -->
+            <div class="card text-center">
+                <div class="stat-number">12,847</div>
+                <div class="stat-label">Active Members</div>
+            </div>
+            <div class="card text-center">
+                <div class="stat-number">3,291</div>
+                <div class="stat-label">Discussions</div>
+            </div>
+            <div class="card text-center">
+                <div class="stat-number">98%</div>
+                <div class="stat-label">Satisfaction Rate</div>
+            </div>
+        </div>
+
+        <div class="grid grid-2 gap-5">
+            <!-- Recent Discussions -->
+            <div class="card">
+                <h3 class="mb-4">Recent Discussions</h3>
+                <div class="space-y-4">
+                    <div class="discussion-item">
+                        <div class="discussion-header">
+                            <span class="discussion-author">Sarah Chen</span>
+                            <span class="discussion-time">2 hours ago</span>
+                        </div>
+                        <h4 class="discussion-title">Best smart home devices for rental properties?</h4>
+                        <p class="discussion-preview">Looking for recommendations on affordable smart home devices that tenants would appreciate...</p>
+                        <div class="discussion-stats">
+                            <span>💬 23 replies</span>
+                            <span>👍 15 likes</span>
+                        </div>
+                    </div>
+                    <div class="discussion-item">
+                        <div class="discussion-header">
+                            <span class="discussion-author">Mike Rodriguez</span>
+                            <span class="discussion-time">5 hours ago</span>
+                        </div>
+                        <h4 class="discussion-title">Investment opportunities in suburban markets</h4>
+                        <p class="discussion-preview">Has anyone seen good returns in suburban real estate lately? I'm considering diversifying...</p>
+                        <div class="discussion-stats">
+                            <span>💬 18 replies</span>
+                            <span>👍 22 likes</span>
+                        </div>
+                    </div>
+                    <div class="discussion-item">
+                        <div class="discussion-header">
+                            <span class="discussion-author">Emma Thompson</span>
+                            <span class="discussion-time">1 day ago</span>
+                        </div>
+                        <h4 class="discussion-title">Property management software recommendations</h4>
+                        <p class="discussion-preview">What software do you use for managing multiple rental properties? Looking for something efficient...</p>
+                        <div class="discussion-stats">
+                            <span>💬 31 replies</span>
+                            <span>👍 28 likes</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn btn-primary w-100 mt-4">View All Discussions</button>
+            </div>
+
+            <!-- Community Features -->
+            <div class="card">
+                <h3 class="mb-4">Community Features</h3>
+                <div class="space-y-4">
+                    <div class="feature-item">
+                        <div class="feature-icon">💬</div>
+                        <div class="feature-content">
+                            <h4>Expert Discussions</h4>
+                            <p>Connect with real estate professionals and share knowledge</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">📊</div>
+                        <div class="feature-content">
+                            <h4>Market Insights</h4>
+                            <p>Get the latest market trends and investment opportunities</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🎯</div>
+                        <div class="feature-content">
+                            <h4>Networking Events</h4>
+                            <p>Join virtual and in-person networking events</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">📚</div>
+                        <div class="feature-content">
+                            <h4>Learning Resources</h4>
+                            <p>Access guides, webinars, and educational content</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn btn-secondary w-100 mt-4">Join Community</button>
+            </div>
+        </div>
+
+        <!-- Upcoming Events -->
+        <div class="card mt-5">
+            <h3 class="mb-4">Upcoming Events</h3>
+            <div class="grid grid-3 gap-4">
+                <div class="event-card">
+                    <div class="event-date">Dec 15</div>
+                    <h4 class="event-title">Real Estate Investment Webinar</h4>
+                    <p class="event-description">Learn advanced investment strategies from industry experts</p>
+                    <button class="btn btn-primary btn-sm w-100">Register</button>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">Dec 22</div>
+                    <h4 class="event-title">Smart Home Technology Showcase</h4>
+                    <p class="event-description">Discover the latest smart home innovations for properties</p>
+                    <button class="btn btn-primary btn-sm w-100">Register</button>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">Jan 5</div>
+                    <h4 class="event-title">Community Meetup</h4>
+                    <p class="event-description">Network with fellow ESTATIQ members in your area</p>
+                    <button class="btn btn-primary btn-sm w-100">Register</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-secondary mt-5">
+        <div class="container py-5">
+            <div class="grid grid-4 gap-4 mb-5">
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">About ESTATIQ</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">About Us</a></li>
+                        <li><a href="#" class="footer-link">Careers</a></li>
+                        <li><a href="#" class="footer-link">Blog</a></li>
+                        <li><a href="#" class="footer-link">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Help Center</a></li>
+                        <li><a href="#" class="footer-link">Contact Us</a></li>
+                        <li><a href="#" class="footer-link">FAQ</a></li>
+                        <li><a href="#" class="footer-link">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link">Terms of Service</a></li>
+                        <li><a href="#" class="footer-link">Cookie Policy</a></li>
+                        <li><a href="#" class="footer-link">Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Twitter">
+                            <span>𝕏</span>
+                        </a>
+                        <a href="#" class="social-link" title="LinkedIn">
+                            <span>in</span>
+                        </a>
+                        <a href="#" class="social-link" title="Facebook">
+                            <span>f</span>
+                        </a>
+                        <a href="#" class="social-link" title="Instagram">
+                            <span>📷</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-divider mb-4"></div>
+            <div class="footer-bottom text-center">
+                <p class="text-secondary text-sm mb-2">© 2024 ESTATIQ Real Estate Intelligence Platform. All rights reserved.</p>
+                <p class="text-tertiary text-sm">Transforming real estate with AI, smart homes, and community insights.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investment Dashboard - ESTATIQ</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/utilities.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">ESTATIQ</a>
+            <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="explore.html" class="nav-link">Explore</a></li>
+                <li><a href="smart-home.html" class="nav-link">Smart Home</a></li>
+                <li><a href="community.html" class="nav-link">Community</a></li>
+                <li><a href="ai-assistant.html" class="nav-link">AI Assistant</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-secondary btn-sm" onclick="toggleTheme()" title="Toggle dark mode">
+                    <span id="theme-icon">🌙</span>
+                </button>
+                <button class="btn btn-primary btn-sm">Sign In</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container py-5">
+        <div class="mb-5">
+            <h1 class="mb-2">Investment Dashboard</h1>
+            <p class="text-secondary">Track your real estate investments, analyze performance, and discover new opportunities with AI-powered insights.</p>
+        </div>
+
+        <!-- Portfolio Overview -->
+        <div class="grid grid-4 gap-4 mb-5">
+            <div class="card text-center">
+                <div class="portfolio-value">$2,450,000</div>
+                <div class="portfolio-label">Total Portfolio Value</div>
+                <div class="portfolio-change positive">+12.5%</div>
+            </div>
+            <div class="card text-center">
+                <div class="portfolio-value">$18,750</div>
+                <div class="portfolio-label">Monthly Cash Flow</div>
+                <div class="portfolio-change positive">+8.3%</div>
+            </div>
+            <div class="card text-center">
+                <div class="portfolio-value">6.2%</div>
+                <div class="portfolio-label">Average Cap Rate</div>
+                <div class="portfolio-change positive">+0.8%</div>
+            </div>
+            <div class="card text-center">
+                <div class="portfolio-value">8.1%</div>
+                <div class="portfolio-label">Annual ROI</div>
+                <div class="portfolio-change positive">+2.1%</div>
+            </div>
+        </div>
+
+        <div class="grid grid-2 gap-5 mb-5">
+            <!-- Investment Performance -->
+            <div class="card">
+                <h3 class="mb-4">Portfolio Performance</h3>
+                <div class="chart-placeholder">
+                    <div class="chart-line">
+                        <div class="line-point" style="left: 0%; top: 80%;"></div>
+                        <div class="line-point" style="left: 20%; top: 75%;"></div>
+                        <div class="line-point" style="left: 40%; top: 70%;"></div>
+                        <div class="line-point" style="left: 60%; top: 65%;"></div>
+                        <div class="line-point" style="left: 80%; top: 60%;"></div>
+                        <div class="line-point" style="left: 100%; top: 55%;"></div>
+                    </div>
+                </div>
+                <div class="chart-labels">
+                    <span>Jan</span>
+                    <span>Mar</span>
+                    <span>May</span>
+                    <span>Jul</span>
+                    <span>Sep</span>
+                    <span>Nov</span>
+                </div>
+            </div>
+
+            <!-- Asset Allocation -->
+            <div class="card">
+                <h3 class="mb-4">Asset Allocation</h3>
+                <div class="allocation-chart">
+                    <div class="allocation-item">
+                        <div class="allocation-bar">
+                            <div class="allocation-fill residential" style="width: 45%;"></div>
+                        </div>
+                        <div class="allocation-info">
+                            <span class="allocation-type">Residential</span>
+                            <span class="allocation-value">45% ($1,102,500)</span>
+                        </div>
+                    </div>
+                    <div class="allocation-item">
+                        <div class="allocation-bar">
+                            <div class="allocation-fill commercial" style="width: 35%;"></div>
+                        </div>
+                        <div class="allocation-info">
+                            <span class="allocation-type">Commercial</span>
+                            <span class="allocation-value">35% ($857,500)</span>
+                        </div>
+                    </div>
+                    <div class="allocation-item">
+                        <div class="allocation-bar">
+                            <div class="allocation-fill industrial" style="width: 15%;"></div>
+                        </div>
+                        <div class="allocation-info">
+                            <span class="allocation-type">Industrial</span>
+                            <span class="allocation-value">15% ($367,500)</span>
+                        </div>
+                    </div>
+                    <div class="allocation-item">
+                        <div class="allocation-bar">
+                            <div class="allocation-fill land" style="width: 5%;"></div>
+                        </div>
+                        <div class="allocation-info">
+                            <span class="allocation-type">Land</span>
+                            <span class="allocation-value">5% ($122,500)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Investment Properties -->
+        <div class="card mb-5">
+            <h3 class="mb-4">Investment Properties</h3>
+            <div class="properties-table">
+                <div class="table-header">
+                    <span>Property</span>
+                    <span>Type</span>
+                    <span>Purchase Price</span>
+                    <span>Current Value</span>
+                    <span>Monthly Income</span>
+                    <span>Cap Rate</span>
+                    <span>ROI</span>
+                </div>
+                <div class="table-row">
+                    <span>Downtown Office Building</span>
+                    <span>Commercial</span>
+                    <span>$850,000</span>
+                    <span>$950,000</span>
+                    <span>$6,500</span>
+                    <span>7.2%</span>
+                    <span class="roi-positive">+11.8%</span>
+                </div>
+                <div class="table-row">
+                    <span>Apartment Complex A</span>
+                    <span>Residential</span>
+                    <span>$1,200,000</span>
+                    <span>$1,350,000</span>
+                    <span>$8,400</span>
+                    <span>6.5%</span>
+                    <span class="roi-positive">+12.5%</span>
+                </div>
+                <div class="table-row">
+                    <span>Warehouse District</span>
+                    <span>Industrial</span>
+                    <span>$600,000</span>
+                    <span>$650,000</span>
+                    <span>$3,200</span>
+                    <span>5.8%</span>
+                    <span class="roi-positive">+8.3%</span>
+                </div>
+                <div class="table-row">
+                    <span>Retail Plaza</span>
+                    <span>Commercial</span>
+                    <span>$750,000</span>
+                    <span>$800,000</span>
+                    <span>$5,200</span>
+                    <span>6.8%</span>
+                    <span class="roi-positive">+6.7%</span>
+                </div>
+                <div class="table-row">
+                    <span>Suburban Land</span>
+                    <span>Land</span>
+                    <span>$150,000</span>
+                    <span>$200,000</span>
+                    <span>$0</span>
+                    <span>N/A</span>
+                    <span class="roi-positive">+33.3%</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-3 gap-4">
+            <!-- Market Opportunities -->
+            <div class="card">
+                <h3 class="mb-4">Market Opportunities</h3>
+                <div class="space-y-3">
+                    <div class="opportunity-item">
+                        <h4 class="opportunity-title">Emerging Tech District</h4>
+                        <p class="opportunity-description">High-growth area with 15% YoY appreciation</p>
+                        <div class="opportunity-metrics">
+                            <span>Cap Rate: 7.5%</span>
+                            <span>Risk: Low</span>
+                        </div>
+                    </div>
+                    <div class="opportunity-item">
+                        <h4 class="opportunity-title">Suburban Development</h4>
+                        <p class="opportunity-description">Family-oriented communities with steady demand</p>
+                        <div class="opportunity-metrics">
+                            <span>Cap Rate: 6.2%</span>
+                            <span>Risk: Medium</span>
+                        </div>
+                    </div>
+                    <div class="opportunity-item">
+                        <h4 class="opportunity-title">Commercial Redevelopment</h4>
+                        <p class="opportunity-description">Historic buildings with modernization potential</p>
+                        <div class="opportunity-metrics">
+                            <span>Cap Rate: 8.1%</span>
+                            <span>Risk: High</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Risk Analysis -->
+            <div class="card">
+                <h3 class="mb-4">Risk Analysis</h3>
+                <div class="risk-metrics">
+                    <div class="risk-item">
+                        <span class="risk-label">Portfolio Diversification</span>
+                        <span class="risk-score good">Good</span>
+                    </div>
+                    <div class="risk-item">
+                        <span class="risk-label">Market Exposure</span>
+                        <span class="risk-score moderate">Moderate</span>
+                    </div>
+                    <div class="risk-item">
+                        <span class="risk-label">Tenant Concentration</span>
+                        <span class="risk-score good">Good</span>
+                    </div>
+                    <div class="risk-item">
+                        <span class="risk-label">Interest Rate Sensitivity</span>
+                        <span class="risk-score moderate">Moderate</span>
+                    </div>
+                </div>
+                <div class="risk-recommendations">
+                    <h4 class="mb-3">Recommendations</h4>
+                    <ul>
+                        <li>Consider adding more industrial properties</li>
+                        <li>Diversify geographic locations</li>
+                        <li>Review fixed-rate mortgages</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Investment Goals -->
+            <div class="card">
+                <h3 class="mb-4">Investment Goals</h3>
+                <div class="goals-progress">
+                    <div class="goal-item">
+                        <div class="goal-header">
+                            <span class="goal-name">Portfolio Growth</span>
+                            <span class="goal-target">$3M by 2025</span>
+                        </div>
+                        <div class="goal-progress">
+                            <div class="progress-bar" style="width: 81.7%;"></div>
+                        </div>
+                        <span class="goal-current">$2.45M (81.7%)</span>
+                    </div>
+                    <div class="goal-item">
+                        <div class="goal-header">
+                            <span class="goal-name">Monthly Cash Flow</span>
+                            <span class="goal-target">$25K/mo</span>
+                        </div>
+                        <div class="goal-progress">
+                            <div class="progress-bar" style="width: 75%;"></div>
+                        </div>
+                        <span class="goal-current">$18.75K (75%)</span>
+                    </div>
+                    <div class="goal-item">
+                        <div class="goal-header">
+                            <span class="goal-name">Properties Owned</span>
+                            <span class="goal-target">15 properties</span>
+                        </div>
+                        <div class="goal-progress">
+                            <div class="progress-bar" style="width: 80%;"></div>
+                        </div>
+                        <span class="goal-current">12 properties (80%)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-secondary mt-5">
+        <div class="container py-5">
+            <div class="grid grid-4 gap-4 mb-5">
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">About ESTATIQ</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">About Us</a></li>
+                        <li><a href="#" class="footer-link">Careers</a></li>
+                        <li><a href="#" class="footer-link">Blog</a></li>
+                        <li><a href="#" class="footer-link">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Help Center</a></li>
+                        <li><a href="#" class="footer-link">Contact Us</a></li>
+                        <li><a href="#" class="footer-link">FAQ</a></li>
+                        <li><a href="#" class="footer-link">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link">Terms of Service</a></li>
+                        <li><a href="#" class="footer-link">Cookie Policy</a></li>
+                        <li><a href="#" class="footer-link">Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Twitter">
+                            <span>𝕏</span>
+                        </a>
+                        <a href="#" class="social-link" title="LinkedIn">
+                            <span>in</span>
+                        </a>
+                        <a href="#" class="social-link" title="Facebook">
+                            <span>f</span>
+                        </a>
+                        <a href="#" class="social-link" title="Instagram">
+                            <span>📷</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-divider mb-4"></div>
+            <div class="footer-bottom text-center">
+                <p class="text-secondary text-sm mb-2">© 2024 ESTATIQ Real Estate Intelligence Platform. All rights reserved.</p>
+                <p class="text-tertiary text-sm">Transforming real estate with AI, smart homes, and community insights.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js" type="module"></script>
+</body>
+</html>

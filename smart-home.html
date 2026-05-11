@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Home Dashboard - ESTATIQ</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/utilities.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">ESTATIQ</a>
+            <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="explore.html" class="nav-link">Explore</a></li>
+                <li><a href="smart-home.html" class="nav-link active">Smart Home</a></li>
+                <li><a href="community.html" class="nav-link">Community</a></li>
+                <li><a href="ai-assistant.html" class="nav-link">AI Assistant</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-secondary btn-sm" onclick="toggleTheme()" title="Toggle dark mode">
+                    <span id="theme-icon">🌙</span>
+                </button>
+                <button class="btn btn-primary btn-sm">Sign In</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container py-5">
+        <h1 class="mb-4">Smart Home Dashboard</h1>
+
+        <!-- Stats Cards -->
+        <div class="grid grid-3 gap-4 mb-5">
+            <div class="card">
+                <div class="flex-between mb-3">
+                    <h3>Temperature</h3>
+                    <span class="text-2xl">🌡️</span>
+                </div>
+                <div class="text-4xl font-bold text-primary mb-2">72°F</div>
+                <p class="text-secondary">Comfortable</p>
+            </div>
+
+            <div class="card">
+                <div class="flex-between mb-3">
+                    <h3>Humidity</h3>
+                    <span class="text-2xl">💧</span>
+                </div>
+                <div class="text-4xl font-bold text-accent mb-2">45%</div>
+                <p class="text-secondary">Optimal</p>
+            </div>
+
+            <div class="card">
+                <div class="flex-between mb-3">
+                    <h3>Security</h3>
+                    <span class="text-2xl">🔒</span>
+                </div>
+                <div class="badge badge-success mb-2">ARMED</div>
+                <p class="text-secondary">All systems secure</p>
+            </div>
+        </div>
+
+        <!-- Connected Devices -->
+        <div class="card">
+            <h2 class="mb-4">Connected Devices</h2>
+            <div class="grid grid-2 gap-3">
+                <div class="border rounded-lg p-3">
+                    <div class="flex-between items-center mb-2">
+                        <span>Living Room Light</span>
+                        <div class="toggle-switch">
+                            <input type="checkbox" id="light1" checked />
+                            <label for="light1"></label>
+                        </div>
+                    </div>
+                    <p class="text-sm text-secondary">On - 80% brightness</p>
+                </div>
+
+                <div class="border rounded-lg p-3">
+                    <div class="flex-between items-center mb-2">
+                        <span>Bedroom Light</span>
+                        <div class="toggle-switch">
+                            <input type="checkbox" id="light2" />
+                            <label for="light2"></label>
+                        </div>
+                    </div>
+                    <p class="text-sm text-secondary">Off</p>
+                </div>
+
+                <div class="border rounded-lg p-3">
+                    <div class="flex-between items-center mb-2">
+                        <span>Front Door Lock</span>
+                        <div class="toggle-switch">
+                            <input type="checkbox" id="lock1" checked />
+                            <label for="lock1"></label>
+                        </div>
+                    </div>
+                    <p class="text-sm text-secondary">Locked</p>
+                </div>
+
+                <div class="border rounded-lg p-3">
+                    <div class="flex-between items-center mb-2">
+                        <span>Thermostat</span>
+                        <div class="toggle-switch">
+                            <input type="checkbox" id="thermo1" checked />
+                            <label for="thermo1"></label>
+                        </div>
+                    </div>
+                    <p class="text-sm text-secondary">Auto mode - 72°F</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Smart Home Benefits -->
+        <div class="card mt-4">
+            <h3 class="mb-3">Smart Home Benefits</h3>
+            <div class="grid grid-2 gap-4">
+                <div>
+                    <h4 class="text-primary mb-2">💰 Energy Savings</h4>
+                    <p class="text-sm">Reduce energy costs by up to 23% with automated temperature control and smart lighting.</p>
+                </div>
+                <div>
+                    <h4 class="text-primary mb-2">🔒 Enhanced Security</h4>
+                    <p class="text-sm">Remote monitoring, automated locks, and instant alerts for peace of mind.</p>
+                </div>
+                <div>
+                    <h4 class="text-primary mb-2">📱 Remote Control</h4>
+                    <p class="text-sm">Control your home from anywhere using your smartphone or voice commands.</p>
+                </div>
+                <div>
+                    <h4 class="text-primary mb-2">📈 Property Value</h4>
+                    <p class="text-sm">Smart homes sell for 3-5% more on average and attract premium tenants.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-secondary mt-5">
+        <div class="container py-5">
+            <div class="grid grid-4 gap-4 mb-5">
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">About ESTATIQ</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">About Us</a></li>
+                        <li><a href="#" class="footer-link">Careers</a></li>
+                        <li><a href="#" class="footer-link">Blog</a></li>
+                        <li><a href="#" class="footer-link">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Help Center</a></li>
+                        <li><a href="#" class="footer-link">Contact Us</a></li>
+                        <li><a href="#" class="footer-link">FAQ</a></li>
+                        <li><a href="#" class="footer-link">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link">Terms of Service</a></li>
+                        <li><a href="#" class="footer-link">Cookie Policy</a></li>
+                        <li><a href="#" class="footer-link">Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Twitter">
+                            <span>𝕏</span>
+                        </a>
+                        <a href="#" class="social-link" title="LinkedIn">
+                            <span>in</span>
+                        </a>
+                        <a href="#" class="social-link" title="Facebook">
+                            <span>f</span>
+                        </a>
+                        <a href="#" class="social-link" title="Instagram">
+                            <span>📷</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-divider mb-4"></div>
+            <div class="footer-bottom text-center">
+                <p class="text-secondary text-sm mb-2">© 2024 ESTATIQ Real Estate Intelligence Platform. All rights reserved.</p>
+                <p class="text-tertiary text-sm">Transforming real estate with AI, smart homes, and community insights.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Property Manager - ESTATIQ Tenant</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/utilities.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="tenant-portal.html" class="nav-logo">ESTATIQ Tenant</a>
+            <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <!-- <li><a href="tenant-portal.html" class="nav-link">Dashboard</a></li> -->
+                <li><a href="tenant-properties.html" class="nav-link">My Rentals</a></li>
+                <li><a href="tenant-renewals.html" class="nav-link">Renewals</a></li>
+                <li><a href="tenant-maintenance.html" class="nav-link">Maintenance</a></li>
+                <li><a href="tenant-payments.html" class="nav-link">Payments</a></li>
+                <li><a href="tenant-lease.html" class="nav-link">Lease</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-primary btn-sm" onclick="authAction()">Sign Out</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-5">
+        <div class="mb-5">
+            <h1 class="mb-2">Contact Property Manager</h1>
+            <p class="text-secondary">Send a message to your property manager regarding maintenance, concerns, or inquiries.</p>
+        </div>
+        <div id="contactManagerContainer"></div>
+    </main>
+
+    <footer class="footer bg-secondary mt-5">
+        <div class="container py-5">
+            <div class="grid grid-4 gap-4 mb-4">
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">About</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html" class="footer-link">About Us</a></li>
+                        <li><a href="careers.html" class="footer-link">Careers</a></li>
+                        <li><a href="blog.html" class="footer-link">Blog</a></li>
+                        <li><a href="press.html" class="footer-link">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="help.html" class="footer-link">Help Center</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+                        <li><a href="faq.html" class="footer-link">FAQ</a></li>
+                        <li><a href="community.html" class="footer-link">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="privacy.html" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="terms.html" class="footer-link">Terms of Service</a></li>
+                        <li><a href="cookies.html" class="footer-link">Cookie Policy</a></li>
+                        <li><a href="security.html" class="footer-link">Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Twitter">𝕏</a>
+                        <a href="#" class="social-link" title="LinkedIn">in</a>
+                        <a href="#" class="social-link" title="Facebook">f</a>
+                        <a href="#" class="social-link" title="Instagram">📷</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-divider mb-4"></div>
+            <div class="footer-bottom text-center">
+                <p class="text-secondary text-sm mb-2">© 2024 ESTATIQ. All rights reserved.</p>
+                <p class="text-tertiary text-sm">Transforming real estate with AI, smart homes, and community insights.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js" type="module"></script>
+</body>
+</html>

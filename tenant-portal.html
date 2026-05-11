@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tenant Portal - ESTATIQ</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/utilities.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="tenant-portal.html" class="nav-logo">ESTATIQ Tenant</a>
+            <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <!-- <li><a href="tenant-portal.html" class="nav-link active">Dashboard</a></li> -->
+                
+                <li><a href="tenant-rentals.html" class="nav-link">Rent New</a></li>
+                <li><a href="tenant-renewals.html" class="nav-link">Renewals</a></li>
+                <li><a href="tenant-maintenance.html" class="nav-link">Maintenance</a></li>
+                <li><a href="tenant-payments.html" class="nav-link">Payments</a></li>
+                <li><a href="tenant-lease.html" class="nav-link">Lease</a></li>
+                <li><a href="tenant-ai-assistant.html" class="nav-link">AI surveyor</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-primary btn-sm" onclick="authAction()">Sign Out</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container py-5">
+        <div class="mb-5">
+            <h1 class="mb-2">Tenant Portal</h1>
+            <p class="text-secondary">Manage your rental experience with ease. Access payments, maintenance requests, and smart home controls all in one place.</p>
+        </div>
+
+        <div class="grid grid-2 gap-5 mb-5">
+            <!-- Quick Actions -->
+            <div class="card">
+                <h3 class="mb-4">Quick Actions</h3>
+                <div class="space-y-3">
+                    <a href="tenant-payments.html" class="btn btn-primary w-100 mb-2">💳 Pay Rent Online</a>
+                    <a href="tenant-rentals.html" class="btn btn-secondary w-100 mb-2">🏠 Rent New Properties</a>
+                    <a href="tenant-maintenance.html" class="btn btn-secondary w-100 mb-2">🔧 Submit Maintenance Request</a>
+                    <a href="tenant-lease.html" class="btn btn-secondary w-100 mb-2">📄 Download Lease Agreement</a>
+                    <!-- <a href="contact.html" class="btn btn-secondary w-100 mb-2">📞 Contact Property Manager</a> -->
+                    <a href="tenant-payments.html" class="btn btn-secondary w-100">📊 View Payment History</a>
+                </div>
+            </div>
+
+            <!-- Current Property -->
+            <div class="card current-property-card">
+                <div class="property-header-section">
+                    <h3 class="property-title">📍 Current Property</h3>
+                    <span class="property-status active">Active</span>
+                </div>
+                <div class="property-content">
+                    <h2 class="property-name">Modern Downtown Loft</h2>
+                    <p class="property-address">123 Innovation Drive, Tech City, TC 12345</p>
+                    
+                    <div class="property-key-info">
+                        <div class="info-block">
+                            <div class="info-label">Monthly Rent</div>
+                            <div class="info-value money">$2,850</div>
+                        </div>
+                        <div class="info-divider"></div>
+                        <div class="info-block">
+                            <div class="info-label">Lease Expires</div>
+                            <div class="info-value">Dec 31, 2024</div>
+                        </div>
+                        <div class="info-divider"></div>
+                        <div class="info-block">
+                            <div class="info-label">Next Payment</div>
+                            <div class="info-value">Jan 1, 2024</div>
+                        </div>
+                    </div>
+
+                    <div class="property-actions">
+                        <a href="tenant-lease.html" class="action-btn primary">📄 View Lease</a>
+                        <a href="tenant-payments.html" class="action-btn secondary">💳 Pay Rent</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-3 gap-4 mb-5">
+            <!-- Smart Home Controls -->
+            <div class="card">
+                <h3 class="mb-4">Smart Home Controls</h3>
+                <div class="space-y-3">
+                    <div class="smart-control">
+                        <span class="control-icon">💡</span>
+                        <span class="control-name">Living Room Lights</span>
+                        <button class="btn btn-sm btn-secondary">On</button>
+                    </div>
+                    <div class="smart-control">
+                        <span class="control-icon">🌡️</span>
+                        <span class="control-name">Thermostat</span>
+                        <button class="btn btn-sm btn-secondary">72°F</button>
+                    </div>
+                    <div class="smart-control">
+                        <span class="control-icon">🔐</span>
+                        <span class="control-name">Front Door</span>
+                        <button class="btn btn-sm btn-secondary">Locked</button>
+                    </div>
+                    <div class="smart-control">
+                        <span class="control-icon">📹</span>
+                        <span class="control-name">Security Camera</span>
+                        <button class="btn btn-sm btn-secondary">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Activity -->
+            <div class="card">
+                <h3 class="mb-4">Recent Activity</h3>
+                <div class="space-y-3">
+                    <div class="activity-item">
+                        <div class="activity-icon">💳</div>
+                        <div class="activity-content">
+                            <p class="activity-text">Rent payment processed</p>
+                            <span class="activity-time">2 days ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">🔧</div>
+                        <div class="activity-content">
+                            <p class="activity-text">Maintenance request submitted</p>
+                            <span class="activity-time">1 week ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">📄</div>
+                        <div class="activity-content">
+                            <p class="activity-text">Lease agreement renewed</p>
+                            <span class="activity-time">2 weeks ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">📞</div>
+                        <div class="activity-content">
+                            <p class="activity-text">Contacted property manager</p>
+                            <span class="activity-time">3 weeks ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Announcements -->
+            <div class="card">
+                <h3 class="mb-4">Announcements</h3>
+                <div class="space-y-3">
+                    <div class="announcement-item">
+                        <h4 class="announcement-title">Building Maintenance</h4>
+                        <p class="announcement-text">Scheduled elevator maintenance on Dec 20th from 9 AM - 12 PM</p>
+                        <span class="announcement-date">Dec 15, 2023</span>
+                    </div>
+                    <div class="announcement-item">
+                        <h4 class="announcement-title">Holiday Schedule</h4>
+                        <p class="announcement-text">Office will be closed Dec 24-25 for the holidays</p>
+                        <span class="announcement-date">Dec 10, 2023</span>
+                    </div>
+                    <div class="announcement-item">
+                        <h4 class="announcement-title">New Amenities</h4>
+                        <p class="announcement-text">Rooftop garden now open with BBQ facilities</p>
+                        <span class="announcement-date">Dec 5, 2023</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Maintenance Requests -->
+        <div class="card">
+            <h3 class="mb-4">Active Maintenance Requests</h3>
+            <div class="maintenance-table">
+                <div class="maintenance-header">
+                    <span>Issue</span>
+                    <span>Status</span>
+                    <span>Submitted</span>
+                    <span>Priority</span>
+                </div>
+                <div class="maintenance-row">
+                    <span>Leaky faucet in kitchen</span>
+                    <span class="status-in-progress">In Progress</span>
+                    <span>Dec 10, 2023</span>
+                    <span class="priority-medium">Medium</span>
+                </div>
+                <div class="maintenance-row">
+                    <span>Broken light fixture in hallway</span>
+                    <span class="status-completed">Completed</span>
+                    <span>Dec 5, 2023</span>
+                    <span class="priority-low">Low</span>
+                </div>
+                <div class="maintenance-row">
+                    <span>HVAC making strange noise</span>
+                    <span class="status-pending">Pending</span>
+                    <span>Dec 8, 2023</span>
+                    <span class="priority-high">High</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-secondary mt-5">
+        <div class="container py-5">
+            <div class="grid grid-4 gap-4 mb-5">
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">About ESTATIQ</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">About Us</a></li>
+                        <li><a href="#" class="footer-link">Careers</a></li>
+                        <li><a href="#" class="footer-link">Blog</a></li>
+                        <li><a href="#" class="footer-link">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Help Center</a></li>
+                        <li><a href="#" class="footer-link">Contact Us</a></li>
+                        <li><a href="#" class="footer-link">FAQ</a></li>
+                        <li><a href="#" class="footer-link">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link">Terms of Service</a></li>
+                        <li><a href="#" class="footer-link">Cookie Policy</a></li>
+                        <li><a href="#" class="footer-link">Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Twitter">
+                            <span>𝕏</span>
+                        </a>
+                        <a href="#" class="social-link" title="LinkedIn">
+                            <span>in</span>
+                        </a>
+                        <a href="#" class="social-link" title="Facebook">
+                            <span>f</span>
+                        </a>
+                        <a href="#" class="social-link" title="Instagram">
+                            <span>📷</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-divider mb-4"></div>
+            <div class="footer-bottom text-center">
+                <p class="text-secondary text-sm mb-2">© 2024 ESTATIQ Real Estate Intelligence Platform. All rights reserved.</p>
+                <p class="text-tertiary text-sm">Transforming real estate with AI, smart homes, and community insights.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js" type="module"></script>
+</body>
+</html>

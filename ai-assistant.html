@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant - ESTATIQ</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/utilities.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">ESTATIQ</a>
+            <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="explore.html" class="nav-link">Explore</a></li>
+                <li><a href="smart-home.html" class="nav-link">Smart Home</a></li>
+                <li><a href="community.html" class="nav-link">Community</a></li>
+                <li><a href="ai-assistant.html" class="nav-link active">AI Assistant</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-secondary btn-sm" onclick="toggleTheme()" title="Toggle dark mode">
+                    <span id="theme-icon">🌙</span>
+                </button>
+                <button class="btn btn-primary btn-sm">Sign In</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container py-5">
+        <div class="mb-5">
+            <h1 class="mb-2">ESTATIQ AI Assistant</h1>
+            <p class="text-secondary">Powered by advanced real estate intelligence. Ask anything about properties, investments, or smart home technology.</p>
+        </div>
+
+        <div class="grid grid-2 gap-5">
+            <!-- Chat Interface -->
+            <div class="card ai-assistant-chat" style="height: 600px; display: flex; flex-direction: column;">
+                <h3 class="mb-3">💬 Chat</h3>
+                <div id="chatMessages" class="flex-1 overflow-y-auto mb-3 space-y-3" style="flex: 1; overflow-y: auto; padding-right: 0.5rem;">
+                    <div class="ai-message">
+                        <div class="ai-message-content">
+                            <p>Hello! I'm your ESTATIQ AI Assistant. I can help you with:</p>
+                            <ul style="margin-top: 0.5rem; padding-left: 1.2rem;">
+                                <li>Property insights and recommendations</li>
+                                <li>Investment strategy advice</li>
+                                <li>Smart home technology guidance</li>
+                                <li>Market trends and analysis</li>
+                                <li>Tenant management tips</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex gap-2">
+                    <input id="chatInput" type="text" placeholder="Type your question..." class="flex-1" style="margin-bottom: 0;" />
+                    <button class="btn btn-primary" onclick="sendMessage()">Send</button>
+                </div>
+            </div>
+
+            <!-- Quick Questions -->
+            <div class="card">
+                <h3 class="mb-3">Quick Questions</h3>
+                <p class="text-sm text-secondary mb-4">Click any question to get instant AI answers:</p>
+                <div class="space-y-2">
+                    <button class="btn btn-secondary w-100 mb-2" onclick="askQuestion('What is the best real estate investment strategy for 2024?')">
+                        📈 Investment Strategy
+                    </button>
+                    <button class="btn btn-secondary w-100 mb-2" onclick="askQuestion('How do I find the perfect property that matches my budget and lifestyle?')">
+                        🏠 Property Search Tips
+                    </button>
+                    <button class="btn btn-secondary w-100 mb-2" onclick="askQuestion('What are the top benefits of integrating smart home technology?')">
+                        🏡 Smart Home Benefits
+                    </button>
+                    <button class="btn btn-secondary w-100 mb-2" onclick="askQuestion('How can I effectively manage rental properties and tenants?')">
+                        👥 Tenant Management
+                    </button>
+                    <button class="btn btn-secondary w-100 mb-2" onclick="askQuestion('What should I look for in a property for long-term value?')">
+                        📊 Property Analysis
+                    </button>
+                    <button class="btn btn-secondary w-100" onclick="askQuestion('What are current market trends and predictions for real estate?')">
+                        📉 Market Trends
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-secondary mt-5">
+        <div class="container py-5">
+            <div class="grid grid-4 gap-4 mb-5">
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">About ESTATIQ</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">About Us</a></li>
+                        <li><a href="#" class="footer-link">Careers</a></li>
+                        <li><a href="#" class="footer-link">Blog</a></li>
+                        <li><a href="#" class="footer-link">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Help Center</a></li>
+                        <li><a href="#" class="footer-link">Contact Us</a></li>
+                        <li><a href="#" class="footer-link">FAQ</a></li>
+                        <li><a href="#" class="footer-link">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link">Terms of Service</a></li>
+                        <li><a href="#" class="footer-link">Cookie Policy</a></li>
+                        <li><a href="#" class="footer-link">Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Twitter">
+                            <span>𝕏</span>
+                        </a>
+                        <a href="#" class="social-link" title="LinkedIn">
+                            <span>in</span>
+                        </a>
+                        <a href="#" class="social-link" title="Facebook">
+                            <span>f</span>
+                        </a>
+                        <a href="#" class="social-link" title="Instagram">
+                            <span>📷</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-divider mb-4"></div>
+            <div class="footer-bottom text-center">
+                <p class="text-secondary text-sm mb-2">© 2024 ESTATIQ Real Estate Intelligence Platform. All rights reserved.</p>
+                <p class="text-tertiary text-sm">Transforming real estate with AI, smart homes, and community insights.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js" type="module"></script>
+</body>
+</html>

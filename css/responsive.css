@@ -1,0 +1,344 @@
+/* ============================================
+   RESPONSIVE DESIGN
+   Mobile-First Approach
+   ============================================ */
+
+/* -------- MOBILE (320px - 640px) -------- */
+@media (max-width: 640px) {
+    h1 { font-size: 1.75rem; }
+    h2 { font-size: 1.3rem; }
+    h3 { font-size: 1.1rem; }
+    h4 { font-size: 1rem; }
+    
+    .container {
+        padding: 0 1rem;
+    }
+    
+    .nav-menu {
+        display: none;
+        position: fixed;
+        top: 60px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 1.5rem;
+        background: var(--bg-primary);
+        border-bottom: 1px solid var(--border);
+        z-index: 99;
+    }
+    
+    .nav-menu.active {
+        display: flex;
+    }
+    
+    .nav-container {
+        gap: 1rem;
+    }
+    
+    .hamburger {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+        background: none;
+        border: none;
+        padding: 0.5rem;
+    }
+    
+    .hamburger span {
+        width: 24px;
+        height: 2.5px;
+        background: var(--text-primary);
+        transition: all var(--transition-normal);
+        border-radius: 2px;
+    }
+    
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(45deg) translateY(10px);
+    }
+    
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .hamburger.active span:nth-child(3) {
+        transform: rotate(-45deg) translateY(-10px);
+    }
+    
+    .nav-actions {
+        gap: 0.8rem;
+    }
+    
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: 1fr;
+    }
+    
+    .flex-between {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    
+    .btn {
+        width: 100%;
+        justify-content: center;
+        padding: 0.85rem 1rem;
+        font-size: 0.9rem;
+    }
+    
+    .btn-lg {
+        padding: 1rem 1.5rem;
+    }
+    
+    .card {
+        padding: 1.2rem;
+    }
+    
+    .modal {
+        width: 92%;
+        padding: 1.5rem;
+    }
+    
+    .hero-section {
+        padding: 2rem 0;
+    }
+    
+    .hero-section h1 {
+        font-size: 2rem;
+        line-height: 1.3;
+    }
+    
+    .hero-section p {
+        font-size: 0.95rem;
+    }
+    
+    .footer-title {
+        font-size: 0.95rem;
+    }
+    
+    .footer-links {
+        gap: 0.5rem;
+    }
+    
+    .footer-link {
+        font-size: 0.85rem;
+    }
+    
+    .social-link {
+        width: 36px;
+        height: 36px;
+        font-size: 0.85rem;
+    }
+    
+    .input-group {
+        gap: 0.4rem;
+    }
+    
+    label {
+        font-size: 0.75rem;
+    }
+    
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="number"],
+    input[type="date"],
+    select,
+    textarea {
+        padding: 0.7rem 0.9rem;
+        font-size: 0.9rem;
+    }
+    
+    .badge {
+        padding: 0.35rem 0.65rem;
+        font-size: 0.7rem;
+    }
+}
+
+/* -------- TABLET (641px - 1024px) -------- */
+@media (min-width: 641px) and (max-width: 1024px) {
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 1.875rem; }
+    h3 { font-size: 1.5rem; }
+    
+    .grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .container {
+        padding: 0 1.25rem;
+    }
+    
+    .nav-menu {
+        display: flex !important;
+        gap: 1.5rem;
+    }
+    
+    .hamburger {
+        display: none !important;
+    }
+    
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+}
+
+/* -------- DESKTOP (1025px+) -------- */
+@media (min-width: 1025px) {
+    .hamburger {
+        display: none !important;
+    }
+    
+    .nav-menu {
+        display: flex !important;
+    }
+}
+
+/* -------- LARGE DESKTOP (1280px+) -------- */
+@media (min-width: 1280px) {
+    .container {
+        max-width: 1280px;
+    }
+}
+    .container {
+        max-width: 1400px;
+    }
+    
+    h1 { font-size: 3.5rem; }
+    h2 { font-size: 2.75rem; }
+    h3 { font-size: 2.25rem; }
+}
+
+/* -------- LANDSCAPE MODE -------- */
+@media (orientation: landscape) and (max-height: 500px) {
+    .hero {
+        padding: 1rem 0;
+    }
+    
+    .navbar {
+        padding: 0.5rem 0;
+    }
+    
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.25rem; }
+}
+
+/* -------- TOUCH DEVICES -------- */
+@media (hover: none) and (pointer: coarse) {
+    .btn,
+    .card,
+    .nav-link {
+        padding: 1.25rem 1.5rem;
+    }
+    
+    .modal {
+        width: 98%;
+        max-width: 90vw;
+    }
+}
+
+/* -------- HIGH DENSITY DISPLAYS -------- */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .border { border-width: 0.5px; }
+}
+
+/* -------- REDUCED MOTION -------- */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* -------- DARK MODE MEDIA QUERY -------- */
+@media (prefers-color-scheme: dark) {
+    body {
+        color-scheme: dark;
+    }
+}
+
+/* -------- PRINT STYLES -------- */
+@media print {
+    .navbar,
+    .nav-menu,
+    .btn,
+    .modal {
+        display: none;
+    }
+    
+    body {
+        background: white;
+        color: black;
+    }
+    
+    a {
+        color: black;
+    }
+}
+
+/* -------- FEATURE QUERIES -------- */
+@supports (backdrop-filter: blur(10px)) {
+    .navbar {
+        backdrop-filter: blur(10px);
+    }
+    
+    .card-glass {
+        backdrop-filter: blur(10px);
+    }
+}
+
+/* -------- GRID RESPONSIVE HELPERS -------- */
+@media (min-width: 641px) {
+    .grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .grid-4 {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* -------- MARGIN & PADDING RESPONSIVE -------- */
+@media (max-width: 640px) {
+    .mb-4 { margin-bottom: 1rem; }
+    .mt-4 { margin-top: 1rem; }
+    .p-4 { padding: 1rem; }
+}
+
+/* -------- SIDEBAR LAYOUT -------- */
+@media (max-width: 1024px) {
+    .sidebar {
+        display: none;
+    }
+    
+    .main-content {
+        width: 100%;
+    }
+}
+
+@media (min-width: 1025px) {
+    .layout-with-sidebar {
+        display: grid;
+        grid-template-columns: 250px 1fr;
+        gap: 2rem;
+    }
+}

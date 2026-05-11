@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers - ESTATIQ</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/utilities.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">ESTATIQ</a>
+            <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="explore.html" class="nav-link">Explore</a></li>
+                <li><a href="smart-home.html" class="nav-link">Smart Home</a></li>
+                <li><a href="community.html" class="nav-link">Community</a></li>
+                <li><a href="ai-assistant.html" class="nav-link">AI Assistant</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-secondary btn-sm" onclick="toggleTheme()" title="Toggle dark mode">
+                    <span id="theme-icon">🌙</span>
+                </button>
+                <button class="btn btn-primary btn-sm">Sign In</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <div class="hero-section">
+            <div class="container py-5">
+                <div class="text-center">
+                    <h1 class="mb-4">Join Our Team</h1>
+                    <p class="text-lg mb-4">Help us revolutionize real estate investing through technology and innovation</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Why Join Us -->
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="mb-4">Why ESTATIQ?</h2>
+                <p class="text-lg text-secondary">We're building the future of real estate investing</p>
+            </div>
+            <div class="grid grid-3 gap-4">
+                <div class="card text-center">
+                    <div class="text-4xl mb-3">🚀</div>
+                    <h4 class="mb-3">Impact</h4>
+                    <p class="text-secondary">Work on technology that democratizes real estate investing for millions</p>
+                </div>
+                <div class="card text-center">
+                    <div class="text-4xl mb-3">💡</div>
+                    <h4 class="mb-3">Innovation</h4>
+                    <p class="text-secondary">Be part of cutting-edge AI and machine learning projects</p>
+                </div>
+                <div class="card text-center">
+                    <div class="text-4xl mb-3">🌍</div>
+                    <h4 class="mb-3">Growth</h4>
+                    <p class="text-secondary">Join a fast-growing startup with unlimited potential</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Our Culture -->
+        <div class="bg-secondary py-5">
+            <div class="container">
+                <div class="grid grid-2 gap-5 items-center">
+                    <div>
+                        <h2 class="mb-4">Our Culture</h2>
+                        <p class="text-secondary mb-4">
+                            At ESTATIQ, we believe in fostering a culture of innovation, collaboration, and continuous learning.
+                            Our team consists of passionate individuals who are driven by the mission to transform real estate investing.
+                        </p>
+                        <ul class="text-secondary mb-4">
+                            <li class="mb-2">🌟 <strong>Ownership:</strong> Take initiative and own your projects from start to finish</li>
+                            <li class="mb-2">🤝 <strong>Collaboration:</strong> Work closely with cross-functional teams</li>
+                            <li class="mb-2">📈 <strong>Growth:</strong> Continuous learning and professional development</li>
+                            <li class="mb-2">🎯 <strong>Impact:</strong> Make a real difference in people's financial futures</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=400&fit=crop"
+                             alt="Our team culture" class="rounded-lg w-100" />
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Open Positions -->
+        <div class="container py-5">
+            <h2 class="text-center mb-5">Open Positions</h2>
+            <div class="grid grid-1 gap-4">
+                <div class="card">
+                    <div class="flex-between mb-3">
+                        <div>
+                            <h4 class="mb-2">Senior AI Engineer</h4>
+                            <p class="text-secondary mb-2">San Francisco, CA • Full-time • Remote</p>
+                        </div>
+                        <span class="badge badge-primary">Hot</span>
+                    </div>
+                    <p class="text-secondary mb-3">
+                        We're looking for an experienced AI engineer to help build our machine learning models for property valuation and market analysis.
+                    </p>
+                    <div class="flex gap-2 mb-3">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">AWS</span>
+                    </div>
+                    <a href="#" class="btn btn-primary">Apply Now</a>
+                </div>
+
+                <div class="card">
+                    <div class="flex-between mb-3">
+                        <div>
+                            <h4 class="mb-2">Product Manager</h4>
+                            <p class="text-secondary mb-2">New York, NY • Full-time • Hybrid</p>
+                        </div>
+                        <span class="badge badge-secondary">New</span>
+                    </div>
+                    <p class="text-secondary mb-3">
+                        Lead product strategy and development for our real estate investment platform, working closely with engineering and design teams.
+                    </p>
+                    <div class="flex gap-2 mb-3">
+                        <span class="skill-tag">Product Strategy</span>
+                        <span class="skill-tag">Analytics</span>
+                        <span class="skill-tag">Real Estate</span>
+                        <span class="skill-tag">Agile</span>
+                    </div>
+                    <a href="#" class="btn btn-primary">Apply Now</a>
+                </div>
+
+                <div class="card">
+                    <div class="flex-between mb-3">
+                        <div>
+                            <h4 class="mb-2">Frontend Developer</h4>
+                            <p class="text-secondary mb-2">Austin, TX • Full-time • Remote</p>
+                        </div>
+                    </div>
+                    <p class="text-secondary mb-3">
+                        Build beautiful, responsive user interfaces for our web and mobile applications using modern JavaScript frameworks.
+                    </p>
+                    <div class="flex gap-2 mb-3">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">Figma</span>
+                    </div>
+                    <a href="#" class="btn btn-primary">Apply Now</a>
+                </div>
+
+                <div class="card">
+                    <div class="flex-between mb-3">
+                        <div>
+                            <h4 class="mb-2">Data Scientist</h4>
+                            <p class="text-secondary mb-2">Seattle, WA • Full-time • Remote</p>
+                        </div>
+                    </div>
+                    <p class="text-secondary mb-3">
+                        Analyze real estate market data to develop predictive models and insights for our investment platform.
+                    </p>
+                    <div class="flex gap-2 mb-3">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Statistics</span>
+                        <span class="skill-tag">Pandas</span>
+                    </div>
+                    <a href="#" class="btn btn-primary">Apply Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Benefits -->
+        <div class="bg-primary text-white py-5">
+            <div class="container">
+                <h2 class="text-center mb-5">Benefits & Perks</h2>
+                <div class="grid grid-4 gap-4">
+                    <div class="text-center">
+                        <div class="text-3xl mb-3">💰</div>
+                        <h4 class="mb-2">Competitive Salary</h4>
+                        <p class="text-secondary">Market-leading compensation with equity</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl mb-3">🏥</div>
+                        <h4 class="mb-2">Health Insurance</h4>
+                        <p class="text-secondary">Comprehensive medical, dental, and vision</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl mb-3">🏖️</div>
+                        <h4 class="mb-2">Unlimited PTO</h4>
+                        <p class="text-secondary">Take time off when you need it</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl mb-3">💻</div>
+                        <h4 class="mb-2">Remote Work</h4>
+                        <p class="text-secondary">Work from anywhere in the world</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Application CTA -->
+        <div class="container py-5">
+            <div class="card text-center">
+                <h2 class="mb-4">Ready to Join Our Mission?</h2>
+                <p class="text-secondary mb-4">Don't see a position that matches your skills? We're always looking for talented individuals.</p>
+                <div class="flex-center gap-3">
+                    <a href="mailto:careers@estatiq.com" class="btn btn-primary btn-lg">Send Us Your Resume</a>
+                    <a href="index.html" class="btn btn-outline btn-lg">Learn More About Us</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-secondary mt-5">
+        <div class="container py-5">
+            <div class="grid grid-4 gap-4 mb-4">
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">About</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html" class="footer-link">About Us</a></li>
+                        <li><a href="careers.html" class="footer-link">Careers</a></li>
+                        <li><a href="blog.html" class="footer-link">Blog</a></li>
+                        <li><a href="press.html" class="footer-link">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="help.html" class="footer-link">Help Center</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+                        <li><a href="faq.html" class="footer-link">FAQ</a></li>
+                        <li><a href="community.html" class="footer-link">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="privacy.html" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="terms.html" class="footer-link">Terms of Service</a></li>
+                        <li><a href="cookies.html" class="footer-link">Cookie Policy</a></li>
+                        <li><a href="security.html" class="footer-link">Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Twitter">𝕏</a>
+                        <a href="#" class="social-link" title="LinkedIn">in</a>
+                        <a href="#" class="social-link" title="Facebook">f</a>
+                        <a href="#" class="social-link" title="Instagram">📷</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-divider mb-4"></div>
+            <div class="footer-bottom text-center">
+                <p class="text-secondary text-sm mb-2">© 2024 ESTATIQ. All rights reserved.</p>
+                <p class="text-tertiary text-sm">Transforming real estate with AI, smart homes, and community insights.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js" type="module"></script>
+</body>
+</html>

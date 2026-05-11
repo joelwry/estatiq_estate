@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESTATIQ - Real Estate Intelligence Platform</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/utilities.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">ESTATIQ</a>
+            <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="explore.html" class="nav-link">Explore</a></li>
+                <li><a href="smart-home.html" class="nav-link">Smart Home</a></li>
+                <li><a href="community.html" class="nav-link">Community</a></li>
+                <li><a href="ai-assistant.html" class="nav-link">AI Assistant</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-secondary btn-sm" onclick="toggleTheme()" title="Toggle dark mode">
+                    <span id="theme-icon">🌙</span>
+                </button>
+                <button class="btn btn-primary btn-sm">Sign In</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <div class="hero-section">
+            <div class="container py-5">
+                <div class="grid grid-2 gap-4 items-center">
+                    <div class="slide-in-left">
+                        <h1 class="mb-4">The Future of Real Estate Intelligence</h1>
+                        <p class="text-lg mb-4">
+                            ESTATIQ combines cutting-edge AI, smart home technology, and community insights to revolutionize how you buy, sell, and manage properties. Join thousands of investors who trust our platform.
+                        </p>
+                        <div class="hero-stats mb-4">
+                            <div class="stat">
+                                <div class="stat-value">50K+</div>
+                                <div class="stat-label">Properties Listed</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-value">$2.5B+</div>
+                                <div class="stat-label">Transactions</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat">4.9★</div>
+                                <div class="stat-label">User Rating</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-3 mb-4">
+                            <a href="explore.html" class="btn btn-primary btn-lg">Explore Properties</a>
+                            <a href="ai-assistant.html" class="btn btn-outline btn-lg">Try AI Assistant</a>
+                        </div>
+                        <p class="text-sm text-secondary">✨ Free account setup • No hidden fees • 24/7 support</p>
+                    </div>
+                    <div class="slide-in-right">
+                        <div class="hero-image-container">
+                            <img src="https://media.istockphoto.com/id/2234177242/photo/new-north-carolina-water-front-neighborhood-homes-sunset-night-wide-shot.webp?a=1&b=1&s=612x612&w=0&k=20&c=VXz2RH-YvQqgsugwXWNJcSsQNucYVhjMfth2lkxdiLI="
+                                 alt="Modern real estate platform" class="rounded-lg w-100 hero-image" />
+                            <div class="hero-floating-card">
+                                <div class="text-sm font-bold">🏠 Property Sold</div>
+                                <div class="text-lg font-bold text-primary">$2.1M</div>
+                                <div class="text-xs text-secondary">+15% above asking</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Featured Properties -->
+        <div class="container py-5">
+            <h2 class="text-center mb-5">Featured Properties</h2>
+            <div class="grid grid-3">
+                <div class="card hover-lift">
+                    <img src="https://images.unsplash.com/photo-1448630360428-65456885c650?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHJlYWwlMjBlc3RhdGV8ZW58MHx8MHx8fDA%3D" alt="Modern Downtown Penthouse" class="rounded-lg mb-3 w-100" />
+                    <h3 class="mb-2">Modern Downtown Penthouse</h3>
+                    <p class="text-secondary mb-2">New York, NY</p>
+                    <div class="flex-between mb-3">
+                        <span class="text-lg font-bold money-value">$2.5M</span>
+                        <span class="badge badge-success">3 bed</span>
+                    </div>
+                    <a href="property.html?id=1" class="btn btn-primary w-100">View Details</a>
+                </div>
+
+                <div class="card hover-lift">
+                    <img src="https://images.unsplash.com/photo-1634344656611-0773d8dbbe2c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8cmVhbCUyMGVzdGF0ZXxlbnwwfHwwfHx8MA%3D%3D" alt="Coastal Family Home" class="rounded-lg mb-3 w-100" />
+                    <h3 class="mb-2">Coastal Family Home</h3>
+                    <p class="text-secondary mb-2">Santa Monica, CA</p>
+                    <div class="flex-between mb-3">
+                        <span class="text-lg font-bold money-value">$1.8M</span>
+                        <span class="badge badge-success">4 bed</span>
+                    </div>
+                    <a href="property.html?id=2" class="btn btn-primary w-100">View Details</a>
+                </div>
+
+                <div class="card hover-lift">
+                    <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=400&h=300&fit=crop" alt="Contemporary Estate" class="rounded-lg mb-3 w-100" />
+                    <h3 class="mb-2">Contemporary Estate</h3>
+                    <p class="text-secondary mb-2">Los Angeles, CA</p>
+                    <div class="flex-between mb-3">
+                        <span class="text-lg font-bold money-value">$3.2M</span>
+                        <span class="badge badge-success">5 bed</span>
+                    </div>
+                    <a href="property.html?id=5" class="btn btn-primary w-100">View Details</a>
+                </div>
+
+                <div class="card hover-lift">
+                    <img src="https://images.unsplash.com/photo-1558036117-15d82a90b9b1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fHJlYWwlMjBlc3RhdGV8ZW58MHx8MHx8fDA%3D" alt="Luxury Condo Tower" class="rounded-lg mb-3 w-100" />
+                    <h3 class="mb-2">Luxury Condo Tower</h3>
+                    <p class="text-secondary mb-2">Miami, FL</p>
+                    <div class="flex-between mb-3">
+                        <span class="text-lg font-bold money-value">$950K</span>
+                        <span class="badge badge-success">2 bed</span>
+                    </div>
+                    <a href="property.html?id=4" class="btn btn-primary w-100">View Details</a>
+                </div>
+
+                <div class="card hover-lift">
+                    <img src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fHJlYWwlMjBlc3RhdGV8ZW58MHx8MHx8fDA%3D" alt="Sunset beach villa" class="rounded-lg mb-3 w-100" />
+                    <h3 class="mb-2">Sunset Beach Villa</h3>
+                    <p class="text-secondary mb-2">Denver, CO</p>
+                    <div class="flex-between mb-3">
+                        <span class="text-lg font-bold money-value">$950K</span>
+                        <span class="badge badge-success">4 bed</span>
+                    </div>
+                    <a href="property.html?id=9" class="btn btn-primary w-100">View Details</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Why Choose ESTATIQ -->
+        <div class="bg-secondary py-5 mt-5 mb-5">
+            <div class="container">
+                <h2 class="text-center mb-5">Why Choose ESTATIQ?</h2>
+                <div class="grid grid-4 gap-4">
+                    <div class="text-center">
+                        <div class="text-4xl mb-2">🤖</div>
+                        <h4>AI-Powered Matching</h4>
+                        <p class="text-sm">Advanced algorithms find your perfect property in seconds</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-2">📊</div>
+                        <h4>Real-Time Analytics</h4>
+                        <p class="text-sm">Market data and investment insights at your fingertips</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-2">🏡</div>
+                        <h4>Smart Home Ready</h4>
+                        <p class="text-sm">IoT integration and automation built-in</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-2">👥</div>
+                        <h4>Investor Community</h4>
+                        <p class="text-sm">Connect with successful real estate investors</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- How It Works -->
+        <div class="container py-5 mb-5">
+            <h2 class="text-center mb-5">How ESTATIQ Works</h2>
+            <div class="grid grid-3 gap-4">
+                <div class="text-center">
+                    <div class="step-number">1</div>
+                    <h4 class="mb-3">Create Your Profile</h4>
+                    <p class="text-secondary">Tell us about your investment goals, budget, and preferences. Our AI learns what you're looking for.</p>
+                </div>
+                <div class="text-center">
+                    <div class="step-number">2</div>
+                    <h4 class="mb-3">Get Smart Recommendations</h4>
+                    <p class="text-secondary">Receive personalized property matches based on market data, location trends, and your investment criteria.</p>
+                </div>
+                <div class="text-center">
+                    <div class="step-number">3</div>
+                    <h4 class="mb-3">Invest with Confidence</h4>
+                    <p class="text-secondary">Access detailed analytics, schedule viewings, and complete transactions securely on our platform.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonials -->
+        <div class="bg-secondary py-5 mb-5">
+            <div class="container">
+                <h2 class="text-center mb-5">What Our Users Say</h2>
+                <div class="grid grid-3 gap-4">
+                    <div class="card">
+                        <div class="flex mb-3">
+                            <div class="text-warning mr-2">★★★★★</div>
+                            <div class="text-sm text-secondary">Sarah Johnson, Investor</div>
+                        </div>
+                        <p class="text-secondary">"ESTATIQ helped me find my dream investment property in just 3 days. The AI recommendations were spot-on and saved me hours of research."</p>
+                    </div>
+                    <div class="card">
+                        <div class="flex mb-3">
+                            <div class="text-warning mr-2">★★★★★</div>
+                            <div class="text-sm text-secondary">Michael Chen, Real Estate Agent</div>
+                        </div>
+                        <p class="text-secondary">"The analytics tools are incredible. I've increased my clients' returns by 25% using ESTATIQ's market insights."</p>
+                    </div>
+                    <div class="card">
+                        <div class="flex mb-3">
+                            <div class="text-warning mr-2">★★★★★</div>
+                            <div class="text-sm text-secondary">Emma Rodriguez, First-time Investor</div>
+                        </div>
+                        <p class="text-secondary">"As a beginner, I was nervous about real estate investing. ESTATIQ made it simple and profitable. Highly recommend!"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pricing -->
+        <div class="container py-5 mb-5">
+            <h2 class="text-center mb-5">Choose Your Plan</h2>
+            <div class="grid grid-3 gap-4">
+                <div class="card pricing-card">
+                    <div class="text-center mb-4">
+                        <h4 class="mb-2">Explorer</h4>
+                        <div class="pricing-price mb-3">
+                            <span class="text-3xl font-bold">$0</span>
+                            <span class="text-secondary">/month</span>
+                        </div>
+                        <p class="text-secondary mb-4">Perfect for getting started</p>
+                    </div>
+                    <ul class="pricing-features mb-4">
+                        <li>✓ Browse properties</li>
+                        <li>✓ Basic AI recommendations</li>
+                        <li>✓ Market trends</li>
+                        <li>✓ Community access</li>
+                        <li>✗ Advanced analytics</li>
+                        <li>✗ Priority support</li>
+                    </ul>
+                    <a href="login.html" class="btn btn-primary w-100">Get Started Free</a>
+                </div>
+
+                <div class="card pricing-card featured">
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="text-center mb-4">
+                        <h4 class="mb-2">Investor Pro</h4>
+                        <div class="pricing-price mb-3">
+                            <span class="text-3xl font-bold">$29</span>
+                            <span class="text-secondary">/month</span>
+                        </div>
+                        <p class="text-secondary mb-4">For serious investors</p>
+                    </div>
+                    <ul class="pricing-features mb-4">
+                        <li>✓ Everything in Explorer</li>
+                        <li>✓ Advanced AI matching</li>
+                        <li>✓ Portfolio analytics</li>
+                        <li>✓ Investment reports</li>
+                        <li>✓ Priority support</li>
+                        <li>✓ Smart home integration</li>
+                    </ul>
+                    <a href="login.html" class="btn btn-primary w-100">Start Free Trial</a>
+                </div>
+
+                <div class="card pricing-card">
+                    <div class="text-center mb-4">
+                        <h4 class="mb-2">Enterprise</h4>
+                        <div class="pricing-price mb-3">
+                            <span class="text-3xl font-bold">$99</span>
+                            <span class="text-secondary">/month</span>
+                        </div>
+                        <p class="text-secondary mb-4">For real estate professionals</p>
+                    </div>
+                    <ul class="pricing-features mb-4">
+                        <li>✓ Everything in Pro</li>
+                        <li>✓ API access</li>
+                        <li>✓ Custom integrations</li>
+                        <li>✓ White-label options</li>
+                        <li>✓ Dedicated account manager</li>
+                        <li>✓ Advanced reporting</li>
+                    </ul>
+                    <a href="login.html" class="btn btn-primary w-100">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="bg-primary text-white py-5 mb-5">
+            <div class="container text-center">
+                <h2 class="mb-4">Ready to Transform Your Real Estate Investments?</h2>
+                <p class="text-lg mb-4 opacity-90">Join thousands of successful investors who trust ESTATIQ</p>
+                <div class="flex-center gap-3">
+                    <a href="login.html" class="btn btn-secondary btn-lg">Start Investing Today</a>
+                    <a href="ai-assistant.html" class="btn btn-outline btn-lg">Try AI Assistant</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-secondary mt-5">
+        <div class="container py-5">
+            <div class="grid grid-4 gap-4 mb-5">
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">About ESTATIQ</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">About Us</a></li>
+                        <li><a href="#" class="footer-link">Careers</a></li>
+                        <li><a href="#" class="footer-link">Blog</a></li>
+                        <li><a href="#" class="footer-link">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Help Center</a></li>
+                        <li><a href="#" class="footer-link">Contact Us</a></li>
+                        <li><a href="#" class="footer-link">FAQ</a></li>
+                        <li><a href="#" class="footer-link">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link">Terms of Service</a></li>
+                        <li><a href="#" class="footer-link">Cookie Policy</a></li>
+                        <li><a href="#" class="footer-link">Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Twitter">
+                            <span>𝕏</span>
+                        </a>
+                        <a href="#" class="social-link" title="LinkedIn">
+                            <span>in</span>
+                        </a>
+                        <a href="#" class="social-link" title="Facebook">
+                            <span>f</span>
+                        </a>
+                        <a href="#" class="social-link" title="Instagram">
+                            <span>📷</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-divider mb-4"></div>
+            <div class="footer-bottom text-center">
+                <p class="text-secondary text-sm mb-2">© 2024 ESTATIQ Real Estate Intelligence Platform. All rights reserved.</p>
+                <p class="text-tertiary text-sm">Transforming real estate with AI, smart homes, and community insights.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js" type="module"></script>
+</body>
+</html>

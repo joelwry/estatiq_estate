@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Properties - ESTATIQ</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/utilities.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">ESTATIQ</a>
+            <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="explore.html" class="nav-link active">Explore</a></li>
+                <li><a href="smart-home.html" class="nav-link">Smart Home</a></li>
+                <li><a href="community.html" class="nav-link">Community</a></li>
+                <li><a href="ai-assistant.html" class="nav-link">AI Assistant</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-secondary btn-sm" onclick="toggleTheme()" title="Toggle dark mode">
+                    <span id="theme-icon">🌙</span>
+                </button>
+                <button class="btn btn-primary btn-sm">Sign In</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container py-5">
+        <h1 class="mb-4">Explore Properties</h1>
+
+        <!-- Filters -->
+        <div class="grid grid-2 gap-4 mb-5">
+            <div class="input-group">
+                <label>Location</label>
+                <input type="text" id="filterLocation" placeholder="Enter location..." />
+            </div>
+            <div class="input-group">
+                <label>Type</label>
+                <select id="filterType">
+                    <option value="">All Types</option>
+                    <option value="apartment">Apartment</option>
+                    <option value="house">House</option>
+                    <option value="townhouse">Townhouse</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label>Min Price</label>
+                <input type="number" id="filterMinPrice" placeholder="$" />
+            </div>
+            <div class="input-group">
+                <label>Max Price</label>
+                <input type="number" id="filterMaxPrice" placeholder="$" />
+            </div>
+        </div>
+
+        <button class="btn btn-primary mb-4" onclick="filterProperties()">Search Properties</button>
+
+        <!-- Properties Grid -->
+        <div class="grid grid-2 gap-4" id="propertiesGrid">
+            <div class="card hover-lift">
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c52af0?w=400&h=300&fit=crop" alt="Modern Downtown Penthouse" class="rounded-lg mb-3 w-100 h-250" />
+                <h3 class="mb-2">Modern Downtown Penthouse</h3>
+                <p class="text-secondary mb-2">New York, NY</p>
+                <div class="flex-between mb-3">
+                    <span class="text-lg font-bold text-primary">$2.5M</span>
+                    <span class="badge badge-success">3 bed</span>
+                </div>
+                <a href="property.html?id=1" class="btn btn-primary w-100">View Details</a>
+            </div>
+
+            <div class="card hover-lift">
+                <img src="https://images.unsplash.com/photo-1570129477492-45201d1a3c89?w=400&h=300&fit=crop" alt="Coastal Family Home" class="rounded-lg mb-3 w-100 h-250" />
+                <h3 class="mb-2">Coastal Family Home</h3>
+                <p class="text-secondary mb-2">Santa Monica, CA</p>
+                <div class="flex-between mb-3">
+                    <span class="text-lg font-bold text-primary">$1.8M</span>
+                    <span class="badge badge-success">4 bed</span>
+                </div>
+                <a href="property.html?id=2" class="btn btn-primary w-100">View Details</a>
+            </div>
+
+            <div class="card hover-lift">
+                <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=400&h=300&fit=crop" alt="Contemporary Estate" class="rounded-lg mb-3 w-100 h-250" />
+                <h3 class="mb-2">Contemporary Estate</h3>
+                <p class="text-secondary mb-2">Los Angeles, CA</p>
+                <div class="flex-between mb-3">
+                    <span class="text-lg font-bold text-primary">$3.2M</span>
+                    <span class="badge badge-success">5 bed</span>
+                </div>
+                <a href="property.html?id=5" class="btn btn-primary w-100">View Details</a>
+            </div>
+
+            <div class="card hover-lift">
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c52af0?w=400&h=300&fit=crop" alt="Luxury Condo Tower" class="rounded-lg mb-3 w-100 h-250" />
+                <h3 class="mb-2">Luxury Condo Tower</h3>
+                <p class="text-secondary mb-2">Miami, FL</p>
+                <div class="flex-between mb-3">
+                    <span class="text-lg font-bold text-primary">$950K</span>
+                    <span class="badge badge-success">2 bed</span>
+                </div>
+                <a href="property.html?id=4" class="btn btn-primary w-100">View Details</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-secondary mt-5">
+        <div class="container py-5">
+            <div class="grid grid-4 gap-4 mb-5">
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">About ESTATIQ</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">About Us</a></li>
+                        <li><a href="#" class="footer-link">Careers</a></li>
+                        <li><a href="#" class="footer-link">Blog</a></li>
+                        <li><a href="#" class="footer-link">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Help Center</a></li>
+                        <li><a href="#" class="footer-link">Contact Us</a></li>
+                        <li><a href="#" class="footer-link">FAQ</a></li>
+                        <li><a href="#" class="footer-link">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link">Terms of Service</a></li>
+                        <li><a href="#" class="footer-link">Cookie Policy</a></li>
+                        <li><a href="#" class="footer-link">Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title mb-3">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Twitter">
+                            <span>𝕏</span>
+                        </a>
+                        <a href="#" class="social-link" title="LinkedIn">
+                            <span>in</span>
+                        </a>
+                        <a href="#" class="social-link" title="Facebook">
+                            <span>f</span>
+                        </a>
+                        <a href="#" class="social-link" title="Instagram">
+                            <span>📷</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-divider mb-4"></div>
+            <div class="footer-bottom text-center">
+                <p class="text-secondary text-sm mb-2">© 2024 ESTATIQ Real Estate Intelligence Platform. All rights reserved.</p>
+                <p class="text-tertiary text-sm">Transforming real estate with AI, smart homes, and community insights.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js" type="module"></script>
+</body>
+</html>
